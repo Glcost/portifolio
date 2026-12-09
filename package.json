@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-projetos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfólio estático com templates e dados organizados por responsabilidade.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "npm run build && python3 -m http.server 5173 --directory dist",
+    "preview": "python3 -m http.server 5173 --directory dist"
+  },
+  "engines": { "node": ">=18" }
+}
